@@ -1,11 +1,16 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta property="og:title" content="Rahul & Komal – Wedding Invitation">
-<meta property="og:description" content="Join us on 28 December 2026">
-<meta property="og:image" content="https://yoursite.com/whatsapp-preview.jpg">
-<meta property="og:url" content="https://yoursite.com/">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta property="og:type" content="website">
-
+<meta property="og:title" content="Rahul &amp; Komal – Wedding Invitation">
+<meta property="og:description" content="Join us on 28 December 2026">
+<meta property="og:url" content="https://drive.google.com/file/d/152tAQHvYg0TowBIlO_CnpyRwPmYiAXTC/view?usp=drivesd/">
+<meta property="og:image" content="https://drive.google.com/file/d/152tAQHvYg0TowBIlO_CnpyRwPmYiAXTC/view?usp=drivesdk">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="https://drive.google.com/file/d/152tAQHvYg0TowBIlO_CnpyRwPmYiAXTC/view?usp=drivesdk">
+<meta name="twitter:image" content="https://yoursite.com/whatsapp-preview.jpg">
 <title>Rahul &amp; Komal – Wedding Invitation</title>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Great+Vibes&display=swap" rel="stylesheet">
 <style>
@@ -107,7 +112,6 @@ footer .f{font-family:'Great Vibes',cursive;font-size:32px;color:var(--gold);mar
     <br>
     <span style="opacity:.8">Tap below for the full address &amp; directions</span></p>
   <a class="btn" href="https://maps.app.goo.gl/icJWtQtCBaLeet1j6" target="_blank" rel="noopener">Open in Google Maps</a>
-
 </section>
 
 <footer class="rv">
@@ -141,7 +145,7 @@ $('#dots').innerHTML='<i></i>'.repeat(n);
 const dots=[...document.querySelectorAll('#dots i')];dots[0].classList.add('on');
 $('#track').addEventListener('scroll',e=>{const t=e.target,i=Math.round(t.scrollLeft/t.clientWidth);dots.forEach((d,k)=>d.classList.toggle('on',k==i))});
 // events
-$('#events').innerHTML=EVENTS.map(e=>`<div class="ev ${e[5]?'main':''}"><div class="d">${e[1]}<b>${e[2].split(' ')[0]}</b>Dec</div><div><h3>${e[0]}</h3><p>${e[3]} · ${e[4]}</p></div></div>`).join('');
+$('#events').innerHTML=EVENTS.map(e=>`<div class="ev ${e[5]?'main':''}"><div class="d">${e[1]}<b>${e[2].split(' ')[0]}</b>Dec</div><div><h3>${e[0]}</h3><p>${e[3]}${e[4]?' · '+e[4]:''}</p></div></div>`).join('');
 // countdown
 const T=new Date(2026,11,28,19,30).getTime();
 function tick(){let s=Math.max(0,Math.floor((T-Date.now())/1000));const v=[[86400,'Days'],[3600,'Hrs'],[60,'Min'],[1,'Sec']];
